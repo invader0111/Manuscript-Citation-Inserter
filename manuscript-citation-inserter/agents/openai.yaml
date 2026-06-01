@@ -1,0 +1,8 @@
+﻿interface:
+  display_name: "Manuscript Citation Inserter"
+  short_description: "Insert verified citations into manuscript introductions."
+  icon_small: "./assets/hajimi-citation-meme.png"
+  icon_large: "./assets/hajimi-citation-meme.png"
+  brand_color: "#2563EB"
+  default_prompt: "Use $manuscript-citation-inserter to analyze my manuscript introduction, insert appropriate citations, and return the cited text plus a reference list."
+
